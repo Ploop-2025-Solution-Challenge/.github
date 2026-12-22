@@ -295,7 +295,7 @@ Follow the platform-specific instructions below:
       Design
     </td>
     <td align="center">
-       <a href="https://github.com/4ch1o3">
+       <a href="https://github.com/potatd">
        <img src="https://avatars.githubusercontent.com/u/109056574?v=4" width="100px" alt=""/></a><br />
        <b>Jiwon Lee</b><br />
        Flutter
